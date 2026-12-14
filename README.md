@@ -4,11 +4,13 @@
 
 
 📚 Smart Library Management System (MySQL)
+
 A MySQL-based Smart Library Management System designed to manage
 authors, library members, books, and borrowing transactions. This
 project demonstrates practical SQL concepts, from database creation and
 data manipulation to joins, subqueries, aggregate functions, window
 functions, and conditional logic.
+
 
 📌 Project Overview
 The database is named SmartLibraryDB. It contains four related tables:
@@ -27,6 +29,7 @@ references.
 
 Transactions Records book borrowing and return
 activity, including fines.
+
 🧰 Technologies Used
 MySQL
 SQL
@@ -44,7 +47,9 @@ Transactions.book_id references Books.book_id.
 Foreign-key rules use ON UPDATE CASCADE and ON DELETE RESTRICT to
 preserve referential integrity.
 
+
 ✨ Features and SQL Concepts Demonstrated
+
 1. Database and Table Creation
 CREATE DATABASE IF NOT EXISTS
 USE
@@ -52,17 +57,20 @@ CREATE TABLE IF NOT EXISTS
 Primary and foreign keys
 UNIQUE, NOT NULL, DEFAULT, and CHECK constraints
 AUTO_INCREMENT
+
 2. Data Manipulation
 INSERT INTO
 UPDATE
 Safe deletion examples using NOT EXISTS
 Updating available book copies when a book is borrowed or returned
+
 3. Filtering and Sorting
 WHERE, AND, OR, and NOT
 ORDER BY
 LIMIT
 GROUP BY
 HAVING
+
 4. Aggregate Functions
 COUNT()
 SUM()
@@ -87,6 +95,7 @@ Multi-level subqueries
 IN
 NOT EXISTS
 Scalar subquery examples
+
 7. Date and Time Functions
 CURDATE()
 DATE_SUB()
@@ -102,6 +111,7 @@ UPPER()
 TRIM()
 COALESCE()
 NULLIF()
+
 9. Window Functions
 RANK()
 COUNT() OVER()
@@ -111,6 +121,7 @@ ORDER BY
 Window frames such as
 ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
 Moving averages
+
 10. Conditional Logic
 CASE
 EXISTS
@@ -127,25 +138,31 @@ UPDATE, and deletion examples. Transaction and membership dates use
 relative date functions such as CURDATE() and DATE_SUB(), so
 date-based queries remain useful when the script is run later.
 
-🚀 How to Run the Project
+🚀 How to Run the Project ?
+
 Install and open MySQL Workbench or another MySQL client.
 Open the project's .sql file.
 Review the script, then execute it from the beginning.
 The script creates and selects the SmartLibraryDB database,
 creates the tables, and inserts sample data.
 Run the example queries to explore the results.
+
 Optional: Reset the Tables
+
 The SQL file includes commented-out DROP TABLE IF EXISTS statements
 near the beginning. Uncomment them only if you want to delete the
 existing project tables and recreate them. This will remove the data
 currently stored in those tables.
 
 ⚠️ Important Notes
+
 The late-fine example assumes a 14-day loan period and a fine
 rate of ₹5 per late day. These are assumptions used for the
 practical query; the schema does not contain a due_date column.
 The DELETE examples are commented out to prevent accidental data
 loss.
+
+
 A member with transaction records cannot be deleted while the
 foreign-key restriction is in place. Related transaction records
 must be handled first.
@@ -153,6 +170,8 @@ The borrow/return availability updates are demonstration queries. In
 a real application, borrowing and returning should update
 transaction records and book availability together, preferably
 within a database transaction.
+
+
 📂 Suggested Repository Structure
 Smart-Library-Management-System/
 │
@@ -172,6 +191,8 @@ Combining information from multiple tables
 Using subqueries and aggregate functions
 Applying date, string, and conditional functions
 Analysing records with SQL window functions
+
+
 👨‍💻 Author
 Hitesh
 
